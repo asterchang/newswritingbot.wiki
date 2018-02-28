@@ -1,3 +1,4 @@
-**DB**: [Mongo @mLab](https://mlab.com/home)
-
-**Python Runtime**: [Heroku](https://heroku.com)
+- DB: [MongoDB](http://www.mongodb.com)
+  - [基礎教學](https://www.mongodb.com/what-is-mongodb)
+- DB: MongoDB Hosting, [mLab](https://mlab.com/home)
+- Python Runtime: [Heroku](https://heroku.com)
