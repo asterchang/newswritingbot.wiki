@@ -7,7 +7,7 @@
 - DB: [MongoDB](http://www.mongodb.com)
   - [基礎教學](https://www.mongodb.com/what-is-mongodb)
 - MongoDB Hosting: [mLab](https://mlab.com/home)
-- URL [ngrok](https://ngrok.com/)(產生一個對外部的連結)
+- Public URL Generator: [ngrok](https://ngrok.com/)
   - [Mac 安裝方法](https://gist.github.com/jwebcat/ecaac7bc7ee26e01cd4a)
   - ngrok http {port #}
 
