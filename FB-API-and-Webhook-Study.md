@@ -19,7 +19,7 @@
 ***
 
 **Tool and Pacakge**
-- IDE: Python (IDE PyCharm)
+- IDE: PyCharm
 - [Flask](http://flask.pocoo.org/): web service endpoint
 - [pymessenger](https://github.com/davidchua/pymessenger): 運用Bot Class所提供的方法回傳訊息
 - [ngrok](https://ngrok.com/): 產生一個對外部的連結
