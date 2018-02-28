@@ -1,6 +1,6 @@
 **Preparation Steps**
 1. 建立FB粉絲專頁
-..1. ABC
+  1. ABC
 3. FB粉絲專頁 -> 設定 -> 打開,回覆小幫手 “向傳送訊息給你粉絲專頁的所有人傳送即時回覆” 選項
 4. 註冊FB for Developer 帳號
 
