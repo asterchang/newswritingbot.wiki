@@ -1,10 +1,5 @@
-**Tool and Pacakge**
+
 - IDE: [PyCharm](https://www.jetbrains.com/pycharm/)
-- [Flask](http://flask.pocoo.org/): web service endpoint
-- [pymessenger](https://github.com/davidchua/pymessenger): 運用Bot Class所提供的方法回傳訊息
-- [ngrok](https://ngrok.com/): 產生一個對外部的連結
-  - [Mac 安裝方法](https://gist.github.com/jwebcat/ecaac7bc7ee26e01cd4a)
-  - ngrok http {port #}
 - Python Runtime: [Heroku](https://dashboard.heroku.com/apps)
   - Install [Heroku CLI (command line interface)](https://devcenter.heroku.com/articles/heroku-cli)
   - To view log: heroku logs -a {APPNAME}
@@ -12,3 +7,10 @@
 - DB: [MongoDB](http://www.mongodb.com)
   - [基礎教學](https://www.mongodb.com/what-is-mongodb)
 - MongoDB Hosting: [mLab](https://mlab.com/home)
+
+***
+- [Flask](http://flask.pocoo.org/): web service endpoint
+- [pymessenger](https://github.com/davidchua/pymessenger): 運用Bot Class所提供的方法回傳訊息
+- [ngrok](https://ngrok.com/): 產生一個對外部的連結
+  - [Mac 安裝方法](https://gist.github.com/jwebcat/ecaac7bc7ee26e01cd4a)
+  - ngrok http {port #}
