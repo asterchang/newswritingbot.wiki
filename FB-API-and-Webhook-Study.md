@@ -9,8 +9,8 @@
   - 產生隱私權條款 [privacypolicies.com]()
   - 設定隱私政策網址
 3. 撰寫Messenger Bot Python應用程式
-- 撰寫本機版程式 pymessenger + Flask + ngrok [參考教學](https://www.twilio.com/blog/2017/12/facebook-messenger-bot-python.html)
-- 放置到 Heroku [參考教學](https://www.twilio.com/blog/2018/02/facebook-messenger-bot-heroku-python-flask.html)
+- 撰寫本機版程式 pymessenger + Flask + ngrok, [參考教學](https://www.twilio.com/blog/2017/12/facebook-messenger-bot-python.html)
+- 放置到 Heroku, [參考教學](https://www.twilio.com/blog/2018/02/facebook-messenger-bot-heroku-python-flask.html)
 4. 連結FB Messenger應用程式
 - 其他步驟
 - 開啟 FB Messenger應用程式
