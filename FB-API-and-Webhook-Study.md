@@ -1,24 +1,25 @@
 **Preparation Steps**
-1. 建立FB粉絲專頁
-  1. ABC
-3. FB粉絲專頁 -> 設定 -> 打開,回覆小幫手 “向傳送訊息給你粉絲專頁的所有人傳送即時回覆” 選項
-4. 註冊FB for Developer 帳號
+1. [FB Fan Club](http://www.facebook.com)
+- 申請粉絲專頁
+- 設定粉絲專頁： 設定 -> 開啟,回覆小幫手 “向傳送訊息給你粉絲專頁的所有人傳送即時回覆” 選項
+2. [FB for Developer](https://developers.facebook.com/)
+- 申請FB for Developer帳號
+- 新增FB Messenger應用程式
+- 設定隱私權設定：
+  - 產生隱私權條款 [privacypolicies.com]()
+  - 設定隱私政策網址
+3. 撰寫Messenger Bot Python應用程式
+- 撰寫本機版程式 pymessenger + Flask + ngrok [參考教學](https://www.twilio.com/blog/2017/12/facebook-messenger-bot-python.html)
+- 放置到 Heroku [參考教學](https://www.twilio.com/blog/2018/02/facebook-messenger-bot-heroku-python-flask.html)
+4. 連結FB Messenger應用程式
+- 其他步驟
+- 開啟 FB Messenger應用程式
+- **Remark: _FB Messenger 必須送交FB審核，通過後才可以開放給一般使用者使用_**
 
--=以下還沒整理=-
 ***
 
-
-1. 新增FB應用程式，指定為Messenger應用程式
-- 利用privacypolicies.com隱私權產生器，產生網站隱私權，並設定好“隱私政策網址”
-- 將Messenger應用程式設定為開啟
-- Using Python + Flask + PyMessenger
-    - https://www.twilio.com/blog/2017/12/facebook-messenger-bot-python.html
-    - https://www.twilio.com/blog/2018/02/facebook-messenger-bot-heroku-python-flask.html
-- Bot 必須送交FB審核，一般使用者才可以看得到，否則只有管理員可以跟Bot對話
-
--=Tool=-
-
-- Programming Language: Python (IDE PyCharm)
+**Tool and Pacakge**
+- IDE: Python (IDE PyCharm)
 - Flask: a microframework to create web endpoint RESTful API
 - PyMessenger
 - ngrok: a service that will create a public URL and it allows you to create a secure tunnel to localhost services, even behind NAT (official https://ngrok.com)( Mac instructions https://gist.github.com/jwebcat/ecaac7bc7ee26e01cd4a)
